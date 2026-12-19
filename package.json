@@ -27,14 +27,14 @@
     "@eslint/js": "^10.0.1",
     "@textlint/types": "^15.7.1",
     "@types/node": "^24.13.3",
-    "eslint": "^10.8.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "npm-run-all2": "^9.0.3",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.3",
     "textlint-scripts": "^15.7.1",
     "textlint-tester": "^15.7.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.65.0"
+    "typescript-eslint": "^8.76.0"
   },
   "name": "textlint-rule-period-in-list-item-with-morpheme-match",
   "directories": {
