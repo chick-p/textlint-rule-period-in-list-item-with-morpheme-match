@@ -68,7 +68,7 @@ const collectLastStrNodes = (paragraphNode: TxtParagraphNode): TxtStrNode[] => {
   return lastStrNodes;
 };
 
-// eslint-disable-next-line typescript/ban-ts-comment
+// oxlint-disable-next-line typescript/ban-ts-comment
 // @ts-ignore
 const report: TextlintRuleModule<Options> = (context, options = {}) => {
   const { Syntax, RuleError, report, fixer, getSource } = context;
