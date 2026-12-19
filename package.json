@@ -18,23 +18,20 @@
     "lint": "run-s lint:*",
     "lint:tsc": "tsc --noEmit",
     "lint:prettier": "prettier --check .",
-    "lint:eslint": "eslint \"src/**/*.ts\"",
+    "lint:oxlint": "oxlint src",
     "fix": "run-s fix:*",
     "fix:prettier": "prettier -w .",
-    "fix:eslint": "pnpm run lint:eslint --fix"
+    "fix:oxlint": "pnpm run lint:oxlint --fix"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@textlint/types": "^16.1.4",
     "@types/node": "^24.19.5",
-    "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
     "npm-run-all2": "^9.1.0",
+    "oxlint": "^1.98.0",
     "prettier": "^3.10.3",
     "textlint-scripts": "^16.1.4",
     "textlint-tester": "^16.1.4",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript": "^6.0.3"
   },
   "name": "textlint-rule-period-in-list-item-with-morpheme-match",
   "directories": {
