@@ -45,7 +45,7 @@
   "description": "",
   "dependencies": {
     "@textlint/ast-node-types": "^15.7.1",
-    "check-ends-with-period": "^3.0.2",
+    "check-ends-with-period": "^4.0.0",
     "kuromojin": "^3.1.0"
   }
 }
