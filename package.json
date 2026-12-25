@@ -27,7 +27,7 @@
     "@textlint/types": "^16.1.4",
     "@types/node": "^24.19.5",
     "npm-run-all2": "^9.1.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "textlint-scripts": "^16.1.4",
     "textlint-tester": "^16.1.4",
